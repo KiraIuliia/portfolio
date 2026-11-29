@@ -1,0 +1,101 @@
+@font-face{font-family:'Zurich BT';src:url(../fonts/zurich-bt.woff2) format('woff2'),url(../fonts/zurich-bt.ttf) format('truetype');font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --role:#00a651; /* Bottega Veneta green, used only for roles */
+  --bg:#fff;--ink:#111;--soft:#444;--mute:#9a9a9a;--faint:#cdcdcd;--hair:#ececec;
+  --small:'Zurich BT','Zurich','Hanken Grotesk',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:Manrope,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.s{font-family:var(--small);font-weight:400;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+a.s:hover,button.s:hover{color:var(--ink)}
+
+.page{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(340px,1fr) minmax(0,720px) minmax(340px,1fr);grid-template-rows:auto 1fr auto;padding:44px 56px}
+.top{grid-column:1/4;display:flex;justify-content:center;align-items:center;gap:48px;flex-wrap:wrap}
+.top .name{color:var(--ink);letter-spacing:.3em}
+.top .here{display:inline-flex;align-items:center;gap:8px}
+.here{display:inline-flex;align-items:center;gap:9px;color:var(--ink)}
+.mk{flex:none;display:block}
+.main{grid-column:2;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.side{grid-column:3;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-left:40px}
+.bottom{grid-column:1/4;display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
+.view{animation:fade .5s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* map */
+svg.map{overflow:visible;display:block}
+svg.map path.b{fill:none;stroke:#dedede;stroke-width:.7;stroke-linejoin:round}
+svg.map circle.pt{cursor:pointer;transition:opacity .3s}
+.maplabel{font-family:var(--small);font-size:9px;letter-spacing:.14em;fill:#8a8a8a;text-transform:uppercase}
+.side .legend{margin-top:18px}
+
+/* home */
+.intro{text-align:center;margin-bottom:60px}
+.intro p{font-size:17px;line-height:1.7;color:#555;max-width:520px;margin:18px auto 0}
+.dirs{display:flex;flex-direction:column;align-items:center;gap:26px}
+.dir{display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .3s}
+.dir .w{font-size:76px;font-weight:200;letter-spacing:.06em;line-height:1;color:var(--ink)}
+.dir .mk{color:var(--ink);margin-bottom:4px}
+.dir .meta{display:flex;gap:28px;flex-wrap:wrap;justify-content:center}
+.dirs:hover .dir{opacity:.35}.dirs .dir:hover{opacity:1}
+
+/* reel */
+.filters{display:flex;justify-content:center;gap:30px;flex-wrap:wrap}
+.filters button{padding-bottom:4px;border-bottom:1px solid transparent}
+.filters button.on{color:var(--ink);border-color:var(--ink)}
+.drum{position:relative;height:560px;perspective:2200px;overflow:hidden;margin-top:10px;touch-action:none;
+  -webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+.cyl{position:absolute;left:0;right:0;top:50%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.it{position:absolute;left:0;right:0;height:120px;margin-top:-60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;backface-visibility:hidden;transition:opacity .4s;text-align:center;cursor:pointer}
+.it .t{font-size:34px;font-weight:200;color:#c9c9c9;transition:font-size .4s,color .4s;display:flex;align-items:center;gap:14px}
+.it .t .mk{opacity:0;transition:opacity .4s}
+.it .r,.it .tg{display:flex;gap:22px;opacity:0;transition:opacity .4s;justify-content:center}
+.it .r{color:var(--role)}.facts .v.role{color:var(--role)}.it .tg span{color:var(--mute)}
+.it.on .t{color:var(--ink);font-size:46px}.it.on .t .mk{opacity:1}
+.it.on .r,.it.on .tg{opacity:1}.it.on .y{color:var(--ink)}
+.peek{display:flex;justify-content:center;gap:10px;margin-top:8px;height:92px}
+.peek img{height:92px;width:auto;max-width:180px;object-fit:cover;cursor:pointer}
+
+/* project */
+.page.proj{grid-template-columns:1fr minmax(0,620px) 380px 1fr}
+.page.proj .top,.page.proj .bottom{grid-column:1/5}
+.page.proj .main{grid-column:2}
+.page.proj.nophoto .main{display:none}
+.page.proj.nophoto .info{grid-column:2/4;max-width:560px;margin:0 auto;padding-left:0}
+.info{grid-column:3;display:flex;flex-direction:column;justify-content:center;padding-left:56px;gap:22px}
+.hero{height:min(560px,62vh);display:flex;align-items:center;justify-content:center}
+.hero img{max-height:100%;max-width:100%;object-fit:contain}
+.thumbs{display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.thumbs img{height:42px;width:56px;object-fit:cover;opacity:.4;cursor:pointer;transition:opacity .3s}.thumbs img.on,.thumbs img:hover{opacity:1}
+.info h1{font-size:44px;font-weight:200;line-height:1.05}
+.info p{font-size:15px;line-height:1.75;color:var(--soft)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:8px 22px}
+.facts .v{color:var(--ink)}
+.nda{border-top:1px solid var(--hair);padding-top:14px}
+
+/* about */
+.about{display:flex;flex-direction:column;gap:44px;align-items:center;text-align:center}
+.about p{font-size:18px;line-height:1.75;color:var(--soft);max-width:560px}
+.edu{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;text-align:left}
+.edu .v{color:var(--ink)}
+.edu small{display:flex;gap:18px;flex-wrap:wrap;margin-top:3px}
+
+@media(max-width:1000px){
+  .page,.page.proj{grid-template-columns:1fr;padding:28px 16px;gap:28px}
+  .top,.bottom,.main,.side,.info,.page.proj .top,.page.proj .bottom,.page.proj .main,.page.proj.nophoto .info{grid-column:1}
+  .top{gap:14px 26px}.top .name{flex-basis:100%;text-align:center}.bottom{gap:22px}
+  .page:has(.drum) .side{display:none}
+  .side{padding:0}
+  .info{padding-left:0}
+  .dir .w{font-size:44px}
+  .dir .meta{flex-direction:column;align-items:center;gap:6px;text-align:center}
+  .intro{margin-bottom:36px}
+  .drum{height:440px}
+  .it .t{font-size:24px}.it.on .t{font-size:30px}
+  .info h1{font-size:34px}
+}
+
+/* petrol sheen that follows the cursor */
+#oil{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50;mix-blend-mode:multiply;filter:blur(6px) saturate(1.15);will-change:transform}
+@media(prefers-reduced-motion:reduce),(hover:none){#oil{display:none}}

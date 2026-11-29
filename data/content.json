@@ -1,0 +1,1411 @@
+{
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}. Never use slashes, middle dots or ampersands in texts.",
+  "person": {
+    "name": "Kira Iuliia Tselishcheva",
+    "tagline": "curator  designer  researcher",
+    "since": "SINCE 2017",
+    "intro": "A route through the places where I have worked, from immersive theatre in Saint Petersburg to research in Tbilisi. Every point is a chapter.",
+    "about": "Curator, spatial and light designer with a background in architecture and cultural history. Since 2017 I have made exhibitions, scenography, light and installations in Saint Petersburg, Moscow, Milan, Naples, Rome, Madrid, Svaneti and Tbilisi, from independent spaces to national museums.",
+    "contacts": [
+      {
+        "label": "EMAIL",
+        "value": "kiraiuliia@gmail.com",
+        "href": ""
+      }
+    ],
+    "lead": "Curator, spatial and light designer with a background in architecture and cultural history."
+  },
+  "education": [
+    {
+      "years": "2017–2020",
+      "title": "Herzen University",
+      "place": "Saint Petersburg",
+      "detail": "Culturology, Theatre Pedagogy"
+    },
+    {
+      "years": "2020–2024",
+      "title": "Politecnico di Milano",
+      "place": "Milan",
+      "detail": "Architectural Design"
+    },
+    {
+      "years": "since 2025",
+      "title": "Università degli Studi di Milano",
+      "place": "Milan",
+      "detail": "Cultural, Intellectual and Visual History"
+    },
+    {
+      "years": "2025",
+      "title": "Moshka Academy",
+      "place": "Online course",
+      "detail": "Set Design for Cinema"
+    }
+  ],
+  "cities": {
+    "spb": {
+      "name": "Saint Petersburg",
+      "lon": 30.31,
+      "lat": 59.94,
+      "geo": "hi-spb"
+    },
+    "msk": {
+      "name": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "geo": "hi-msk"
+    },
+    "mil": {
+      "name": "Milan",
+      "lon": 9.19,
+      "lat": 45.47,
+      "geo": "hi-mil"
+    },
+    "nap": {
+      "name": "Naples",
+      "lon": 14.25,
+      "lat": 40.85,
+      "geo": "hi-nap"
+    },
+    "esp": {
+      "name": "Madrid",
+      "lon": -3.7038,
+      "lat": 40.4168
+    },
+    "rom": {
+      "name": "Rome",
+      "lon": 12.48,
+      "lat": 41.9,
+      "geo": "hi-rom"
+    },
+    "kgd": {
+      "name": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "geo": "hi-kgd"
+    },
+    "mes": {
+      "name": "Mestia",
+      "lon": 42.73,
+      "lat": 43.05,
+      "geo": "hi-mes"
+    },
+    "tbs": {
+      "name": "Tbilisi",
+      "lon": 44.79,
+      "lat": 41.71,
+      "geo": "hi-tbs"
+    },
+    "mne": {
+      "name": "Montenegro",
+      "lon": 18.84,
+      "lat": 42.29,
+      "geo": "hi-bud"
+    },
+    "usa": {
+      "name": "USA",
+      "lon": -74.0,
+      "lat": 40.7,
+      "noMap": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "institute",
+      "city": "spb",
+      "from": 2017,
+      "to": 2020,
+      "direction": "culture",
+      "education": true,
+      "title": "Herzen University",
+      "role": "Culturology, Theatre Pedagogy",
+      "text": "Bachelor studies in culturology and theatre pedagogy at the Institute of Philosophy of Man, the ground for everything that followed.",
+      "venues": [
+        {
+          "name": "Institute of Philosophy of Man",
+          "note": "cultural studies",
+          "lon": 30.3185,
+          "lat": 59.9568,
+          "approx": true
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "faceless",
+      "city": "spb",
+      "from": 2017,
+      "to": 2018,
+      "direction": "crossover",
+      "title": "Faceless",
+      "role": "Prop Master, Stage Administrator",
+      "text": "My first big stage: an immersive theatre in a three storey mansion styled as a town of 1905. I ran the stage and the props, found objects at flea markets and aged them by hand, so every detail down to the wardrobe was rethought.",
+      "venues": [
+        {
+          "name": "Faceless",
+          "note": "immersive theatre",
+          "lon": 30.3225,
+          "lat": 59.9437
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/faceless/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/faceless/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "city": "spb",
+      "from": 2017,
+      "to": 2018,
+      "direction": "culture",
+      "title": "Puzzle Festival",
+      "role": "Curator, Co-organiser",
+      "text": "It began as an exhibition of photographs taken from the city's rooftops and grew into a festival of photography, painting, music, fashion shows and performances. Four editions in four venues, with lectures and workshops. My first job, and a lot of responsibility.",
+      "venues": [
+        {
+          "name": "Bergholz Centre",
+          "note": "first exhibition",
+          "lon": 30.346,
+          "lat": 59.931
+        },
+        {
+          "name": "Loft Balty",
+          "note": "second edition",
+          "lon": 30.299,
+          "lat": 59.905
+        },
+        {
+          "name": "Etazhi Loft",
+          "note": "third edition",
+          "lon": 30.3545,
+          "lat": 59.9205
+        },
+        {
+          "name": "Raduga",
+          "note": "fourth edition",
+          "lon": 30.349,
+          "lat": 59.869
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/puzzle/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/puzzle/08.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "management",
+        "production"
+      ]
+    },
+    {
+      "id": "graduation",
+      "city": "spb",
+      "from": 2017,
+      "to": 2020,
+      "direction": "design",
+      "title": "VVM Graduation Ceremonies",
+      "role": "Stage Manager",
+      "text": "Anniversary graduation ceremonies with opera and ballet by soloists of the Mikhailovsky Theatre. I started as a coordinator, made the decorations in 2020, and spent the last season as stage manager.",
+      "venues": [
+        {
+          "name": "VVM office",
+          "note": "Malaya Morskaya",
+          "lon": 30.312,
+          "lat": 59.9348
+        },
+        {
+          "name": "Residence K2",
+          "note": "Kamenny Island",
+          "lon": 30.2905,
+          "lat": 59.98
+        },
+        {
+          "name": "Summer Palace",
+          "note": "Peterhof",
+          "lon": 29.9086,
+          "lat": 59.885
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/graduation/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/graduation/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/graduation/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/graduation/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/graduation/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/graduation/06.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "letniy",
+      "city": "spb",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "title": "Letniy Festival",
+      "role": "Set Designer",
+      "text": "A summer techno festival in a field in Leningrad Oblast. I built a seven metre slide from old wooden boards, finished with four layers of coverings and running with water, so you could slide straight down to the river.",
+      "venues": [
+        {
+          "name": "Letniy",
+          "note": "Volkhov district",
+          "lon": 32.33,
+          "lat": 59.92,
+          "approx": true
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/letniy/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/letniy/02.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "zavtra",
+      "city": "spb",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "group": "Sevkabel Port",
+      "title": "Zavtra Festival",
+      "role": "Set Designer",
+      "text": "Two installations for an international ecological music festival with more than 10,000 visitors. One used mirrors so that people would see their reflections in each other; the other was a double projection, nature on one side and people on the other.",
+      "venues": [
+        {
+          "name": "Zavtra festival",
+          "note": "scenography",
+          "lon": 30.238,
+          "lat": 59.9248
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/zavtra/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/10.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/11.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/zavtra/12.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bar",
+      "city": "spb",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "group": "Sevkabel Port",
+      "title": "Bar",
+      "role": "Set Designer",
+      "text": "The bar of Club at Sevkabel Port. I looked after the plants and dressed the space for parties during its only season.",
+      "venues": [
+        {
+          "name": "Bar",
+          "note": "venue operations",
+          "lon": 30.24,
+          "lat": 59.9232
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/bar/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bar/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bar/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bar/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bar/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bar/06.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "sonata",
+      "city": "spb",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "title": "Sonata Samhain",
+      "role": "Set Designer",
+      "text": "A night in the Trubetskoy Naryshkin Palace where every room had its own mystical theme and actors played with the guests. At the end we all burned a wooden sculpture together.",
+      "venues": [
+        {
+          "name": "Trubetskoy Naryshkin Palace",
+          "note": "Sonata Samhain",
+          "lon": 30.3527,
+          "lat": 59.9476,
+          "approx": true
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sonata/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sonata/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "mutabor",
+      "city": "msk",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "title": "59°57′ 30°19′",
+      "role": "Installations Setup",
+      "text": "A party named after the coordinates of Saint Petersburg: Petersburg techno collectives on four stages of Mutabor, the best known techno club in Moscow, with more than 5,000 visitors.",
+      "venues": [
+        {
+          "name": "Mutabor",
+          "note": "scenography",
+          "lon": 37.683,
+          "lat": 55.718,
+          "approx": true
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/mutabor/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/10.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/mutabor/11.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "dlt",
+      "city": "spb",
+      "from": 2019,
+      "to": 2019,
+      "direction": "design",
+      "title": "DLT",
+      "role": "Window Display Setup",
+      "text": "Two Dolce and Gabbana windows for the New Year season at the oldest department store in Saint Petersburg, with two large window screens. I also restored the old chair you can see in the photo.",
+      "venues": [
+        {
+          "name": "DLT",
+          "note": "window displays",
+          "lon": 30.3235,
+          "lat": 59.9385
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/dlt/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/dlt/07.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "lastflower",
+      "city": "spb",
+      "from": 2020,
+      "to": 2020,
+      "direction": "design",
+      "title": "The Last Flower",
+      "role": "Mixed Media Artist",
+      "text": "A laser installation for Profilactica, a psytrance festival in an abandoned children's camp. A laser hits a crystal and splits into hundreds of rays, mirrored by the spikes of the installation and made visible by smoke.",
+      "venues": [
+        {
+          "name": "The Last Flower",
+          "note": "Petrovskoye",
+          "lon": 30.21,
+          "lat": 60.53,
+          "approx": true
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/lastflower/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/lastflower/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/lastflower/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/lastflower/04.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "sotvorenie",
+      "city": "msk",
+      "from": 2020,
+      "to": 2020,
+      "direction": "crossover",
+      "title": "Sotvorenie",
+      "role": "Technical Director",
+      "text": "A collective exhibition of young Moscow artists, made together in a building still under reconstruction. In three days the site became a gallery, with an exhibition, a party, a tattoo studio and a concert.",
+      "venues": [
+        {
+          "name": "Zubovsky Boulevard",
+          "note": "So-tvoreniye",
+          "lon": 37.5895,
+          "lat": 55.736
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sotvorenie/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/sotvorenie/09.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "production",
+        "management"
+      ]
+    },
+    {
+      "id": "ugly",
+      "city": "spb",
+      "from": 2021,
+      "to": 2021,
+      "direction": "design",
+      "group": "Sevkabel Port",
+      "title": "Ugly",
+      "role": "Stage Designer",
+      "text": "A new life for one of my earlier installations: a rhombus sculpture made with a lighting artist, a light source and the accent of the stage. Read in Russian, Ugly sounds like angles, and the sculpture is full of them.",
+      "venues": [
+        {
+          "name": "Ugly",
+          "note": "light installation",
+          "lon": 30.2422,
+          "lat": 59.9217
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/ugly/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/ugly/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/ugly/03.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "polimi",
+      "city": "mil",
+      "from": 2020,
+      "to": 2024,
+      "direction": "design",
+      "education": true,
+      "title": "Politecnico di Milano",
+      "role": "Architecture",
+      "text": "Architecture studies in Milan, completed in 2024.",
+      "venues": [
+        {
+          "name": "Politecnico di Milano",
+          "note": "architecture",
+          "lon": 9.2274,
+          "lat": 45.4786
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "tdfntn",
+      "city": "mil",
+      "from": 2022,
+      "to": 2022,
+      "direction": "crossover",
+      "title": "T.D.F.N.T.N.",
+      "role": "Curator",
+      "text": "A solo exhibition of Daniil Vasiliev in Del Creatives space, a former workshop for coffee machines that we turned into a gallery. I curated it from the first idea to the opening and made the poster and printed materials. More than 200 visitors.",
+      "venues": [
+        {
+          "name": "Del Creatives",
+          "note": "T.D.F.N.T.N.",
+          "lon": 9.17604,
+          "lat": 45.50534
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/tdfntn/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tdfntn/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "art direction",
+        "production"
+      ]
+    },
+    {
+      "id": "manga",
+      "city": "nap",
+      "from": 2022,
+      "to": 2022,
+      "direction": "culture",
+      "title": "Manga Heroes",
+      "role": "Curatorial Assistant",
+      "text": "A large exhibition of Japanese manga culture in the hall of Pompeii of the National Archaeological Museum. Most of my work was preparation and installation.",
+      "venues": [
+        {
+          "name": "National Archaeological Museum",
+          "note": "MANN",
+          "lon": 14.2505,
+          "lat": 40.8535
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/manga/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/manga/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "godofcoffee",
+      "city": "mil",
+      "from": 2022,
+      "to": 2022,
+      "direction": "crossover",
+      "title": "God of Coffee",
+      "role": "Art Director",
+      "text": "The closing party of Milano Coffee Week at BWT Italia. I was responsible for all the visual and art content: I invited an artist from France who filled the space with digital artworks and a painter who showed their paintings, and brought together the DJs and the light.",
+      "venues": [
+        {
+          "name": "BWT Italia",
+          "note": "art direction",
+          "lon": 9.2027,
+          "lat": 45.4668
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/godofcoffee/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/godofcoffee/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/godofcoffee/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/godofcoffee/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/godofcoffee/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/godofcoffee/06.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "art direction",
+        "management"
+      ]
+    },
+    {
+      "id": "043",
+      "city": "esp",
+      "from": 2024,
+      "to": 2024,
+      "direction": "design",
+      "title": "043",
+      "role": "Light Setup Technician",
+      "text": "A music event in Madrid. High altitude work: installing and configuring the lighting according to the light plot.",
+      "venues": [
+        {
+          "name": "043",
+          "note": "light setup",
+          "lon": -3.7038,
+          "lat": 40.4168,
+          "approx": true
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "apophis",
+      "city": "mil",
+      "from": 2024,
+      "to": 2024,
+      "direction": "design",
+      "title": "Apophis",
+      "role": "Light Operator",
+      "text": "Light design and operation for the parties of a tech house club.",
+      "venues": [
+        {
+          "name": "Apophis",
+          "note": "tech house club",
+          "lon": 9.1985,
+          "lat": 45.464
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "pit",
+      "city": "mil",
+      "from": 2024,
+      "to": 2025,
+      "direction": "design",
+      "title": "PYT",
+      "role": "Light Designer",
+      "text": "A dinner show restaurant. Design, programming and operation of the stage light for cabaret shows, video, and mirror balls across the whole room controlled through MadMapper.",
+      "venues": [
+        {
+          "name": "PYT",
+          "note": "light design",
+          "lon": 9.164,
+          "lat": 45.4925
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "tunnel",
+      "city": "mil",
+      "from": 2025,
+      "to": 2025,
+      "direction": "design",
+      "title": "Tunnel Club",
+      "role": "Light Operator",
+      "text": "Light design and operation for the parties of a techno club.",
+      "venues": [
+        {
+          "name": "Tunnel Club",
+          "note": "techno club",
+          "lon": 9.2076,
+          "lat": 45.4875
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "statale",
+      "city": "mil",
+      "from": 2025,
+      "to": null,
+      "direction": "culture",
+      "education": true,
+      "title": "Università degli Studi di Milano",
+      "role": "Cultural, Intellectual and Visual History",
+      "text": "Master studies in cultural, intellectual and visual history.",
+      "venues": [
+        {
+          "name": "Università Statale",
+          "note": "visual history",
+          "lon": 9.1945,
+          "lat": 45.4605
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "surveillance",
+      "city": "mil",
+      "from": 2025,
+      "to": 2025,
+      "direction": "culture",
+      "title": "Surveillance",
+      "role": "Curator",
+      "text": "A media art exhibition and festival: more than twenty international artists working with video, installation and digital media, across two venues.",
+      "venues": [
+        {
+          "name": "Nama",
+          "note": "Via Agordat, Martesana",
+          "lon": 9.2255,
+          "lat": 45.505
+        },
+        {
+          "name": "Lito Studio",
+          "note": "Surveillance",
+          "lon": 9.203,
+          "lat": 45.44
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/surveillance/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/surveillance/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "management",
+        "production"
+      ]
+    },
+    {
+      "id": "platform",
+      "city": "mil",
+      "from": 2025,
+      "to": 2025,
+      "direction": "design",
+      "nda": true,
+      "title": "The Platform",
+      "role": "Architectural Designer",
+      "text": "Restaurant and residential interiors: space planning, technical drawings, budgets and site measurements. In parallel I developed a furniture line for a Turkish brand. The projects are under NDA and are not shown here.",
+      "venues": [
+        {
+          "name": "The Platform",
+          "note": "interior design",
+          "lon": 9.2068,
+          "lat": 45.4768
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "usaweb",
+      "city": "usa",
+      "from": 2026,
+      "to": 2026,
+      "direction": "design",
+      "nda": true,
+      "title": "Web Design",
+      "role": "Website Development",
+      "tags": [],
+      "text": "Web design and website development for a client in the USA. The project is under NDA and is not shown here.",
+      "venues": [
+        {
+          "name": "Remote",
+          "note": "web design",
+          "lon": -74.0,
+          "lat": 40.7
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "bulgari",
+      "city": "rom",
+      "from": 2025,
+      "to": 2025,
+      "direction": "design",
+      "title": "Bulgari Serpenti",
+      "role": "VR Experience Operator",
+      "text": "An interactive virtual reality experience within the Bulgari Serpenti exhibition at the National Etruscan Museum, Villa Giulia. I ran and maintained the experience and guided the visitors.",
+      "venues": [
+        {
+          "name": "Villa Giulia",
+          "note": "Etruscan Museum",
+          "lon": 12.4772,
+          "lat": 41.9178
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/bulgari/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/bulgari/10.jpg",
+          "caption": ""
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "kant",
+      "city": "kgd",
+      "from": null,
+      "to": null,
+      "direction": "design",
+      "offRoute": true,
+      "title": "Kant Museum",
+      "role": "3D Modelling",
+      "text": "An augmented reality installation in the Kant Museum inside Königsberg Cathedral. I built the 3D models from the client's design.",
+      "venues": [
+        {
+          "name": "Kant Museum",
+          "note": "AR installation",
+          "lon": 20.5113,
+          "lat": 54.7061
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "onecaucasus",
+      "city": "mes",
+      "from": 2025,
+      "to": 2025,
+      "direction": "culture",
+      "title": "One Caucasus",
+      "role": "Curator",
+      "text": "An exhibition of digital technologies created at the Mestia tech hub, high in the mountains of Svaneti.",
+      "venues": [
+        {
+          "name": "One Caucasus",
+          "note": "Mestia tech hub",
+          "lon": 42.727,
+          "lat": 43.0458,
+          "approx": true
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "management"
+      ]
+    },
+    {
+      "id": "topology",
+      "city": "tbs",
+      "from": 2025,
+      "to": 2025,
+      "direction": "culture",
+      "title": "The Topology",
+      "role": "Curator, Producer",
+      "text": "A media art exhibition I conceived, curated and produced, including its set design, at the Tbilisi School for Social Research.",
+      "venues": [
+        {
+          "name": "TSSR",
+          "note": "The Topology",
+          "lon": 44.8017,
+          "lat": 41.6943
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "production",
+        "management"
+      ]
+    },
+    {
+      "id": "tssr",
+      "city": "tbs",
+      "from": 2025,
+      "to": null,
+      "direction": "culture",
+      "title": "Tbilisi School for Social Research",
+      "role": "Researcher",
+      "text": "Research at the Tbilisi School for Social Research, ongoing.",
+      "venues": [
+        {
+          "name": "TSSR",
+          "note": "researcher",
+          "lon": 44.8017,
+          "lat": 41.6943
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "fortresses",
+      "city": "mne",
+      "from": 2025,
+      "to": null,
+      "direction": "crossover",
+      "title": "Austro-Hungarian Fortresses",
+      "role": "Concept",
+      "text": "At the Monteco office in Budva I developed the concept of a project to digitise the Austro-Hungarian heritage of Montenegro, its fortresses.",
+      "venues": [
+        {
+          "name": "Monteco",
+          "note": "Budva office",
+          "lon": 18.841,
+          "lat": 42.286
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "management"
+      ]
+    },
+    {
+      "id": "limonad",
+      "city": "mne",
+      "from": null,
+      "to": null,
+      "direction": "design",
+      "title": "Lemonade Bar",
+      "role": "DJ Set, Visual Installation",
+      "text": "A DJ set and my visual installation at Lemonade Bar on the coast in Rafailovići, Budva.",
+      "venues": [
+        {
+          "name": "Lemonade Bar",
+          "note": "Rafailovići, Budva",
+          "lon": 18.8745,
+          "lat": 42.2786
+        }
+      ],
+      "photos": [],
+      "tags": []
+    },
+    {
+      "id": "sparkg",
+      "city": "tbs",
+      "from": 2026,
+      "to": 2026,
+      "direction": "crossover",
+      "title": "spark.ge",
+      "role": "DJ Set, Visuals, Lecture Producer",
+      "text": "A DJ set with a visual installation, and a lecture I produced in the same space.",
+      "venues": [
+        {
+          "name": "spark.ge",
+          "note": "DJ set",
+          "lon": 44.7735,
+          "lat": 41.7095
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "production"
+      ]
+    }
+  ],
+  "directions": {
+    "culture": "Exhibitions, curation, research",
+    "design": "Scenography, light, installations, architecture",
+    "crossover": "Where curation meets design"
+  }
+}
