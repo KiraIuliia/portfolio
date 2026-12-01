@@ -189,7 +189,11 @@ function about() {
 }
 
 /* ---------- router ---------- */
-function go(h, replace) { if (replace) history.replaceState(null, '', h); else location.hash = h; route(); }
+// setting location.hash fires hashchange, which renders; rendering here too drew every page twice (a visible blink)
+function go(h, replace) {
+  if (replace) { history.replaceState(null, '', h); route(); return; }
+  if (location.hash === h) route(); else location.hash = h;
+}
 function route() {
   reel = null;
   const [path, q] = (location.hash.slice(1) || '/').split('?');
@@ -211,7 +215,18 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); reel.step(-1); }
   if (e.key === 'Enter' && document.getElementById('drum')) reel.open();
 });
-let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(route, 250); });
+// re-render only when the width really changes: on phones the address bar hides on scroll and fires resize,
+// which used to redraw the whole page with its fade-in
+let rt, lastW = innerWidth;
+addEventListener('resize', () => {
+  clearTimeout(rt);
+  rt = setTimeout(() => {
+    if (innerWidth === lastW) return;
+    lastW = innerWidth;
+    document.body.classList.add('still'); route();
+    requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove('still')));
+  }, 250);
+});
 route();
 
 /* ---------- petrol sheen: small iridescent drops that follow the cursor smoothly ---------- */

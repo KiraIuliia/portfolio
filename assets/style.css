@@ -20,7 +20,7 @@ a.s:hover,button.s:hover{color:var(--ink)}
 .main{grid-column:2;display:flex;flex-direction:column;justify-content:center;min-width:0}
 .side{grid-column:3;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-left:40px}
 .bottom{grid-column:1/4;display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
-.view{animation:fade .5s ease}
+.view{animation:fade .5s ease}.still .view{animation:none}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 
 /* map */
