@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "curator  designer  researcher",
@@ -20,19 +20,22 @@
       "years": "2017–2020",
       "title": "Herzen University",
       "place": "Saint Petersburg",
-      "detail": "Culturology, Theatre Pedagogy"
+      "detail": "Culturology, Theatre Pedagogy",
+      "degree": "BA Culturology, Theatre Pedagogy"
     },
     {
       "years": "2020–2024",
       "title": "Politecnico di Milano",
       "place": "Milan",
-      "detail": "Architectural Design"
+      "detail": "Architectural Design",
+      "degree": "BA Architecture"
     },
     {
       "years": "since 2025",
       "title": "Università degli Studi di Milano",
       "place": "Milan",
-      "detail": "Cultural, Intellectual and Visual History"
+      "detail": "Cultural, Intellectual and Visual History",
+      "degree": "MA Cultural, Intellectual and Visual History"
     },
     {
       "years": "2025",
@@ -1536,7 +1539,7 @@
       "id": "bulgari"
     },
     {
-      "name": "Dolce Gabbana",
+      "name": "Dolce & Gabbana",
       "id": "dlt"
     },
     {

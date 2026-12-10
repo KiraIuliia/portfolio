@@ -36,6 +36,7 @@ svg.map circle.pt{cursor:pointer;transition:opacity .3s}
 .yrs{display:flex;justify-content:center;gap:28px}
 .edul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:22px}.edul .s{color:var(--ink)}.edul .s:first-child{color:var(--mute)}.edul+.edul{margin-top:12px}a.edul .s:not(:first-child),.edul a.s{border-bottom:1px solid transparent;padding-bottom:2px}a.edul:hover .s:not(:first-child),.edul a.s:hover{border-color:var(--ink)}
 .dir .key{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}.dir .key .s{color:var(--ink);border-bottom:1px solid transparent;padding-bottom:2px}.dir .key .s:hover{border-color:var(--ink)}
+.intro{padding-top:40px}.dirs{margin-bottom:56px}.edu2+.edul{margin-top:30px}.edu2{flex-direction:column;align-items:center;gap:12px}.edu2 .dg{display:flex;flex-direction:column;align-items:center;gap:4px}.edu2 .dg .s{border:0;padding:0}.edu2 .dg .s:first-child{color:var(--ink)}.edu2 .dg .s:last-child{color:var(--mute)}a.edu2:hover .dg .s:first-child{color:#000}
 .dirs{display:flex;flex-direction:column;align-items:center;gap:26px}
 .dir{display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .3s}
 .dir .w{font-size:76px;font-weight:200;letter-spacing:.06em;line-height:1;color:var(--ink)}
