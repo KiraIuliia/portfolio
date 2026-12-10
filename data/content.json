@@ -2,10 +2,10 @@
   "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
-    "tagline": "curator  designer  researcher",
+    "tagline": "cultural producer  designer  researcher",
     "since": "SINCE 2017",
     "intro": "A route through the places where I have worked, from immersive theatre in Saint Petersburg to research in Tbilisi. Every point is a chapter.",
-    "about": "Curator, spatial and light designer with a background in architecture and cultural history. Since 2017 I have made exhibitions, scenography, light and installations in Saint Petersburg, Moscow, Milan, Naples, Rome, Madrid, Svaneti and Tbilisi, from independent spaces to national museums.",
+    "about": "Cultural producer, spatial and light designer with a background in architecture and cultural history. Since 2017 I have made exhibitions, scenography, light and installations in Saint Petersburg, Moscow, Milan, Naples, Rome, Madrid, Svaneti and Tbilisi, from independent spaces to national museums.",
     "contacts": [
       {
         "label": "EMAIL",
@@ -13,7 +13,7 @@
         "href": ""
       }
     ],
-    "lead": "Curator, spatial and light designer with a background in architecture and cultural history."
+    "lead": "Cultural producer, spatial and light designer with a background in architecture and cultural history."
   },
   "education": [
     {
