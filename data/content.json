@@ -993,7 +993,16 @@
           "approx": true
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/043/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/043/02.jpg",
+          "caption": ""
+        }
+      ],
       "tags": []
     },
     {
