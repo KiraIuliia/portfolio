@@ -1053,6 +1053,11 @@
       ],
       "photos": [
         {
+          "src": "photos/pyt/03.jpg",
+          "video": "photos/pyt/03.mp4",
+          "caption": ""
+        },
+        {
           "src": "photos/pyt/01.jpg",
           "video": "photos/pyt/01.mp4",
           "caption": ""
@@ -1060,11 +1065,6 @@
         {
           "src": "photos/pyt/02.jpg",
           "video": "photos/pyt/02.mp4",
-          "caption": ""
-        },
-        {
-          "src": "photos/pyt/03.jpg",
-          "video": "photos/pyt/03.mp4",
           "caption": ""
         }
       ],
