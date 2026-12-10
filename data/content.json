@@ -204,7 +204,7 @@
       "to": 2018,
       "direction": "culture",
       "title": "Puzzle Festival",
-      "role": "Curator, Co-organiser",
+      "role": "Curator, Producer",
       "text": "It began as an exhibition of photographs taken from the city's rooftops and grew into a festival of photography, painting, music, fashion shows and performances. Four editions in four venues, with lectures and workshops. My first job, and a lot of responsibility.",
       "venues": [
         {
@@ -813,7 +813,7 @@
       "to": 2022,
       "direction": "crossover",
       "title": "T.D.F.N.T.N.",
-      "role": "Curator",
+      "role": "Curator, Producer",
       "text": "A solo exhibition of Daniil Vasiliev in Del Creatives space, a former workshop for coffee machines that we turned into a gallery. I curated it from the first idea to the opening and made the poster and printed materials. More than 200 visitors.",
       "venues": [
         {
@@ -1134,7 +1134,7 @@
       "to": 2025,
       "direction": "culture",
       "title": "Surveillance",
-      "role": "Curator",
+      "role": "Curator, Producer",
       "text": "A media art exhibition and festival: more than twenty international artists working with video, installation and digital media, across two venues.",
       "venues": [
         {
@@ -1328,7 +1328,7 @@
       "to": 2025,
       "direction": "culture",
       "title": "One Caucasus",
-      "role": "Curator",
+      "role": "Curator, Producer",
       "text": "An exhibition of digital technologies created at the Mestia tech hub, high in the mountains of Svaneti.",
       "venues": [
         {
@@ -1358,6 +1358,7 @@
         }
       ],
       "tags": [
+        "production",
         "management"
       ]
     },
