@@ -101,13 +101,12 @@ function home() {
       ${mark(d, 16)}<span class="w">${d.toUpperCase()}</span>
       <span class="meta"><span class="s">${esc(content.directions[d])}</span><span class="s">${pad(inDir(d).length)} projects</span></span>
       ${key(d)}</a>`).join('');
-  const nCities = new Set(WORK.map(c => c.city)).size;
   const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
   app.innerHTML = `<div class="page view">${top()}
     <main class="main"><div class="intro"><span class="yrs"><span class="s">${words[YEARS] || YEARS} years of practice</span><span class="s">since 2017</span></span><p>${esc(P.lead)}</p>
       <a class="edul edu2" href="#/about"><span class="s">education</span>${(content.education || []).filter(e => e.degree).reverse().map(e => `<span class="dg"><span class="s">${esc(e.degree)}</span><span class="s">${esc(e.title)}</span></span>`).join('')}</a>
       ${(content.trusted || []).length ? `<div class="edul"><span class="s">trusted by</span>${content.trusted.map(t => `<a class="s" href="#/p/${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>` : ''}</div><div class="dirs">${rows}</div></main>
-    <aside class="side"><div id="map"></div><div class="legend s">${words[nCities] || nCities} places</div></aside>${footer()}</div>`;
+    <aside class="side"><div id="map"></div></aside>${footer()}</div>`;
   app.querySelectorAll('[data-go]').forEach(k => k.onclick = e => { e.preventDefault(); e.stopPropagation(); go(k.dataset.go); });
   drawMap(document.getElementById('map'), {...mapSize(true), labels: true});
 }
