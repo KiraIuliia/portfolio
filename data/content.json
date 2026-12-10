@@ -1336,7 +1336,24 @@
           "approx": true
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/onecaucasus/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/onecaucasus/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/onecaucasus/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/onecaucasus/04.jpg",
+          "caption": ""
+        }
+      ],
       "tags": [
         "management"
       ]
