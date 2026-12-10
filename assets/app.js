@@ -90,15 +90,24 @@ const email = (P.contacts || []).find(c => c.label === 'EMAIL');
 const footer = () => `<footer class="bottom"><a class="s" href="#/about">about</a><a class="s" href="#/about">education</a>${email ? `<a class="s" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}</footer>`;
 
 /* ---------- views ---------- */
+const YEARS = new Date().getFullYear() - 2017;
+// key projects under a direction on the home page; each opens its own page
+const key = d => {
+  const cs = ((content.highlights || {})[d] || []).map(id => WORK.find(c => c.id === id)).filter(Boolean);
+  return cs.length ? `<span class="key">${cs.map(c => `<span class="s" data-go="#/p/${c.id}">${esc(c.title)}</span>`).join('')}</span>` : '';
+};
 function home() {
   const rows = DIRS.map(d => `<a class="dir" href="#/${d}">
       ${mark(d, 16)}<span class="w">${d.toUpperCase()}</span>
-      <span class="meta"><span class="s">${esc(content.directions[d])}</span><span class="s">${pad(inDir(d).length)} projects</span></span></a>`).join('');
+      <span class="meta"><span class="s">${esc(content.directions[d])}</span><span class="s">${pad(inDir(d).length)} projects</span></span>
+      ${key(d)}</a>`).join('');
   const nCities = new Set(WORK.map(c => c.city)).size;
   const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
   app.innerHTML = `<div class="page view">${top()}
-    <main class="main"><div class="intro"><span class="s">since 2017</span><p>${esc(P.lead)}</p></div><div class="dirs">${rows}</div></main>
+    <main class="main"><div class="intro"><span class="yrs"><span class="s">${words[YEARS] || YEARS} years of practice</span><span class="s">since 2017</span></span><p>${esc(P.lead)}</p>
+      <a class="edul" href="#/about"><span class="s">education</span>${(content.education || []).filter(e => !/online/i.test(e.place)).reverse().map(e => `<span class="s">${esc(e.title)}</span>`).join('')}</a></div><div class="dirs">${rows}</div></main>
     <aside class="side"><div id="map"></div><div class="legend s">${words[nCities] || nCities} places</div></aside>${footer()}</div>`;
+  app.querySelectorAll('[data-go]').forEach(k => k.onclick = e => { e.preventDefault(); e.stopPropagation(); go(k.dataset.go); });
   drawMap(document.getElementById('map'), {...mapSize(true), labels: true});
 }
 

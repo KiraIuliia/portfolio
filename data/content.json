@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts. highlights: key projects named under each direction on the home page.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "curator  designer  researcher",
@@ -1515,5 +1515,19 @@
     "culture": "Exhibitions, curation, research",
     "design": "Scenography, light, installations, architecture",
     "crossover": "Where curation meets design"
+  },
+  "highlights": {
+    "culture": [
+      "topology",
+      "surveillance"
+    ],
+    "design": [
+      "bulgari",
+      "pit"
+    ],
+    "crossover": [
+      "godofcoffee",
+      "tdfntn"
+    ]
   }
 }
