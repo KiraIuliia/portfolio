@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts. highlights: key projects named under each direction on the home page.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "curator  designer  researcher",
@@ -1529,5 +1529,27 @@
       "godofcoffee",
       "tdfntn"
     ]
-  }
+  },
+  "trusted": [
+    {
+      "name": "Bulgari",
+      "id": "bulgari"
+    },
+    {
+      "name": "Dolce Gabbana",
+      "id": "dlt"
+    },
+    {
+      "name": "National Archaeological Museum, Naples",
+      "id": "manga"
+    },
+    {
+      "name": "National Etruscan Museum, Rome",
+      "id": "bulgari"
+    },
+    {
+      "name": "Milano Coffee Week",
+      "id": "godofcoffee"
+    }
+  ]
 }

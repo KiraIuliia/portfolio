@@ -34,7 +34,7 @@ svg.map circle.pt{cursor:pointer;transition:opacity .3s}
 .intro{text-align:center;margin-bottom:60px}
 .intro p{font-size:17px;line-height:1.7;color:#555;max-width:520px;margin:18px auto 0}
 .yrs{display:flex;justify-content:center;gap:28px}
-.edul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:22px}.edul .s{color:var(--ink)}.edul .s:first-child{color:var(--mute)}
+.edul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:22px}.edul .s{color:var(--ink)}.edul .s:first-child{color:var(--mute)}.edul+.edul{margin-top:12px}a.edul .s:not(:first-child),.edul a.s{border-bottom:1px solid transparent;padding-bottom:2px}a.edul:hover .s:not(:first-child),.edul a.s:hover{border-color:var(--ink)}
 .dir .key{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}.dir .key .s{color:var(--ink);border-bottom:1px solid transparent;padding-bottom:2px}.dir .key .s:hover{border-color:var(--ink)}
 .dirs{display:flex;flex-direction:column;align-items:center;gap:26px}
 .dir{display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .3s}
