@@ -142,7 +142,7 @@ function reelView(dir, role, keep) {
   const drum = document.getElementById('drum');
   let ty = null;
   drum.addEventListener('touchstart', e => { ty = e.touches[0].clientY; }, {passive: true});
-  drum.addEventListener('touchmove', e => { if (ty == null) return; const dy = ty - e.touches[0].clientY; if (Math.abs(dy) > 40) { set(cur + (dy > 0 ? 1 : -1)); ty = e.touches[0].clientY; } }, {passive: true});
+  drum.addEventListener('touchmove', e => { if (ty == null) return; const dy = ty - e.touches[0].clientY; if (Math.abs(dy) > 70) { set(cur + (dy > 0 ? 1 : -1)); ty = e.touches[0].clientY; } }, {passive: true});
   set(cur);
 }
 
@@ -212,7 +212,20 @@ function route() {
 }
 addEventListener('hashchange', route);
 let lock = 0;
-addEventListener('wheel', e => { if (!reel || !document.getElementById('drum')) return; e.preventDefault(); if (Date.now() - lock < 220) return; lock = Date.now(); reel.step((e.deltaY || e.deltaX) > 0 ? 1 : -1); }, {passive: false});
+// the wheel adds up small trackpad deltas; one step per notch or swipe, then a pause that swallows the trackpad's inertia
+let acc = 0, lastWheel = 0;
+addEventListener('wheel', e => {
+  if (!reel || !document.getElementById('drum')) return;
+  e.preventDefault();
+  const now = Date.now(), quiet = now - lastWheel > 180;
+  lastWheel = now;
+  if (now < lock && !quiet) return; // still the same gesture, or its inertia
+  if (quiet) acc = 0;
+  acc += (e.deltaY || e.deltaX) * (e.deltaMode === 1 ? 30 : 1);
+  if (Math.abs(acc) < 60) return;
+  reel.step(acc > 0 ? 1 : -1);
+  acc = 0; lock = now + 650;
+}, {passive: false});
 addEventListener('keydown', e => {
   if (e.key === 'Escape') go('#/');
   if (!reel) return;

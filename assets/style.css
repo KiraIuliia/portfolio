@@ -46,7 +46,7 @@ svg.map circle.pt{cursor:pointer;transition:opacity .3s}
 .filters button.on{color:var(--ink);border-color:var(--ink)}
 .drum{position:relative;height:560px;perspective:2200px;overflow:hidden;margin-top:10px;touch-action:none;
   -webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
-.cyl{position:absolute;left:0;right:0;top:50%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cyl{position:absolute;left:0;right:0;top:50%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.33,1,.68,1)}
 .it{position:absolute;left:0;right:0;height:120px;margin-top:-60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;backface-visibility:hidden;transition:opacity .4s;text-align:center;cursor:pointer}
 .it .t{font-size:34px;font-weight:200;color:#c9c9c9;transition:font-size .4s,color .4s;display:flex;align-items:center;gap:14px}
 .it .t .mk{opacity:0;transition:opacity .4s}

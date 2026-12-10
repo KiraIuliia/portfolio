@@ -1358,7 +1358,52 @@
           "lat": 41.6943
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/topology/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/04.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/05.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/06.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/07.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/08.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/09.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/10.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/topology/11.jpg",
+          "caption": ""
+        }
+      ],
       "tags": [
         "production",
         "management"
