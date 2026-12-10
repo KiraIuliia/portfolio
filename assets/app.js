@@ -146,6 +146,11 @@ function reelView(dir, role, keep) {
   set(cur);
 }
 
+// a photo entry with video plays the clip, its src is the poster frame
+const media = (p, title) => p.video
+  ? `<video src="${esc(p.video)}" poster="${esc(p.src)}" autoplay muted loop playsinline controls preload="metadata"></video>`
+  : `<img src="${esc(p.src)}" alt="${esc(p.caption || title)}">`;
+
 function project(id) {
   const c = ALL.find(x => x.id === id);
   if (!c) return home();
@@ -155,8 +160,8 @@ function project(id) {
   const place = [c.group || (c.venues || []).map(v => v.name).join(', '), city.name].filter(Boolean).filter((v, k, a) => a.indexOf(v) === k).join(', ');
   const has = c.photos.length > 0;
   app.innerHTML = `<div class="page proj view${has ? '' : ' nophoto'}">${top(c.direction)}
-    <main class="main">${has ? `<div class="hero"><img id="hero" src="${esc(c.photos[0].src)}" alt="${esc(c.photos[0].caption || c.title)}"></div>
-      <div class="thumbs">${c.photos.length > 1 ? c.photos.map((p, k) => `<img class="th${k ? '' : ' on'}" src="${esc(thumb(p.src))}" data-full="${esc(p.src)}" alt="" loading="lazy" decoding="async">`).join('') : ''}</div>` : ''}</main>
+    <main class="main">${has ? `<div class="hero" id="hero">${media(c.photos[0], c.title)}</div>
+      <div class="thumbs">${c.photos.length > 1 ? c.photos.map((p, k) => `<img class="th${k ? '' : ' on'}" src="${esc(thumb(p.src))}" data-k="${k}" alt="" loading="lazy" decoding="async">`).join('') : ''}</div>` : ''}</main>
     <section class="info">
       <a class="s here" href="#/${c.direction}">${mark(c.direction, 9)}${c.direction}</a>
       <h1>${esc(c.title)}</h1>
@@ -170,7 +175,7 @@ function project(id) {
       <div id="map"></div>
     </section>
     <footer class="bottom">${prev ? `<a class="s" href="#/p/${prev.id}">← ${esc(prev.title)}</a>` : ''}<a class="s" href="#/${c.direction}?at=${c.id}">back to the reel</a>${next ? `<a class="s" href="#/p/${next.id}">${esc(next.title)} →</a>` : ''}</footer></div>`;
-  app.querySelectorAll('.th').forEach(t => { t.onmouseenter = () => { new Image().src = t.dataset.full; }; t.onclick = () => { document.getElementById('hero').src = t.dataset.full; app.querySelectorAll('.th').forEach(x => x.classList.toggle('on', x === t)); }; });
+  app.querySelectorAll('.th').forEach(t => { const p = c.photos[t.dataset.k]; t.onmouseenter = () => { new Image().src = p.src; }; t.onclick = () => { document.getElementById('hero').innerHTML = media(p, c.title); app.querySelectorAll('.th').forEach(x => x.classList.toggle('on', x === t)); }; });
   drawMap(document.getElementById('map'), {...mapSize(false), only: c.direction, active: c.city});
   if (has) setTimeout(() => c.photos.slice(1, 3).forEach(p => { new Image().src = p.src; }), 800);
   reel = {step: d => { const t = d > 0 ? next : prev; if (t) go('#/p/' + t.id); }, open: () => {}};

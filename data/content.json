@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}. Never use slashes, middle dots or ampersands in texts.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "curator  designer  researcher",
@@ -1014,7 +1014,24 @@
           "lat": 45.464
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/apophis/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/apophis/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/apophis/03.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/apophis/04.jpg",
+          "caption": ""
+        }
+      ],
       "tags": []
     },
     {
@@ -1034,7 +1051,23 @@
           "lat": 45.4925
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/pyt/01.jpg",
+          "video": "photos/pyt/01.mp4",
+          "caption": ""
+        },
+        {
+          "src": "photos/pyt/02.jpg",
+          "video": "photos/pyt/02.mp4",
+          "caption": ""
+        },
+        {
+          "src": "photos/pyt/03.jpg",
+          "video": "photos/pyt/03.mp4",
+          "caption": ""
+        }
+      ],
       "tags": []
     },
     {
@@ -1054,7 +1087,20 @@
           "lat": 45.4875
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/tunnel/01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tunnel/02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "photos/tunnel/03.jpg",
+          "caption": ""
+        }
+      ],
       "tags": []
     },
     {
