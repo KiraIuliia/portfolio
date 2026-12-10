@@ -205,7 +205,7 @@
       "direction": "culture",
       "title": "Puzzle Festival",
       "role": "Curator, Producer",
-      "text": "It began as an exhibition of photographs taken from the city's rooftops and grew into a festival of photography, painting, music, fashion shows and performances. Four editions in four venues, with lectures and workshops. My first job, and a lot of responsibility.",
+      "text": "It began as an exhibition of photographs taken from the city's rooftops and grew into a festival of photography, painting, music, fashion shows and performances. Four editions in four venues, with lectures and workshops. I curated and produced it. My first job, and a lot of responsibility.",
       "venues": [
         {
           "name": "Bergholz Centre",
@@ -814,7 +814,7 @@
       "direction": "crossover",
       "title": "T.D.F.N.T.N.",
       "role": "Curator, Producer",
-      "text": "A solo exhibition of Daniil Vasiliev in Del Creatives space, a former workshop for coffee machines that we turned into a gallery. I curated it from the first idea to the opening and made the poster and printed materials. More than 200 visitors.",
+      "text": "A solo exhibition of Daniil Vasiliev in Del Creatives space, a former workshop for coffee machines that we turned into a gallery. I curated and produced it from the first idea to the opening and made the poster and printed materials. More than 200 visitors.",
       "venues": [
         {
           "name": "Del Creatives",
@@ -1135,7 +1135,7 @@
       "direction": "culture",
       "title": "Surveillance",
       "role": "Curator, Producer",
-      "text": "A media art exhibition and festival: more than twenty international artists working with video, installation and digital media, across two venues.",
+      "text": "A media art exhibition and festival: more than twenty international artists working with video, installation and digital media, across two venues. I curated and produced it.",
       "venues": [
         {
           "name": "Nama",
@@ -1329,7 +1329,7 @@
       "direction": "culture",
       "title": "One Caucasus",
       "role": "Curator, Producer",
-      "text": "An exhibition of digital technologies created at the Mestia tech hub, high in the mountains of Svaneti.",
+      "text": "An exhibition of digital technologies created at the Mestia tech hub, high in the mountains of Svaneti. I curated and produced it.",
       "venues": [
         {
           "name": "One Caucasus",
@@ -1516,9 +1516,9 @@
     }
   ],
   "directions": {
-    "culture": "Exhibitions, curation, research",
+    "culture": "Exhibitions, curation, production",
     "design": "Scenography, light, installations, architecture",
-    "crossover": "Where curation meets design"
+    "crossover": "Where culture meets design"
   },
   "highlights": {
     "culture": [
