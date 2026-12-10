@@ -196,6 +196,10 @@ function about() {
       <span class="s">about</span><p>${esc(P.about)}</p>
       <span class="s">education</span>
       <div class="edu s">${content.education.map(e => `<span>${esc(e.years)}</span><span class="v">${esc(e.title)}<small class="s"><span>${esc(e.detail)}</span><span>${esc(e.place)}</span></small></span>`).join('')}</div>
+      ${content.skills ? `<span class="s">hard skills</span>
+      <div class="edu s">${content.skills.hard.map(h => `<span>${esc(h.area)}</span><span class="v">${esc(h.tools)}</span>`).join('')}</div>
+      <span class="s">soft skills</span>
+      <div class="soft s">${content.skills.soft.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       ${email ? `<span class="s">contact</span><a class="s" style="color:var(--ink)" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}
     </main>
     <aside class="side"><div id="map"></div></aside>${footer()}</div>`;

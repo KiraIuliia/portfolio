@@ -79,10 +79,11 @@ svg.map circle.pt{cursor:pointer;transition:opacity .3s}
 .nda{border-top:1px solid var(--hair);padding-top:14px}
 
 /* about */
-.about{display:flex;flex-direction:column;gap:44px;align-items:center;text-align:center}
+.about{display:flex;flex-direction:column;gap:44px;align-items:center;text-align:center;padding-bottom:56px}
 .about p{font-size:18px;line-height:1.75;color:var(--soft);max-width:560px}
 .edu{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;text-align:left}
 .edu .v{color:var(--ink)}
+.soft{display:flex;flex-direction:column;align-items:center;gap:10px}.soft span{color:var(--ink)}
 .edu small{display:flex;gap:18px;flex-wrap:wrap;margin-top:3px}
 
 @media(max-width:1000px){
