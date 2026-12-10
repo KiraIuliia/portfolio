@@ -1485,7 +1485,13 @@
           "lat": 42.2786
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "src": "photos/lemonade/01.jpg",
+          "video": "photos/lemonade/01.mp4",
+          "caption": ""
+        }
+      ],
       "tags": []
     },
     {
