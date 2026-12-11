@@ -80,9 +80,9 @@ const mobile = () => matchMedia('(max-width:1000px)').matches;
 const mapSize = big => mobile() ? {w: Math.min(innerWidth - 32, 360), h: 260} : big ? {w: 300, h: 400} : {w: 220, h: 200};
 
 /* ---------- shared pieces ---------- */
-function top(current) {
+function top(current, back) {
   const links = DIRS.map(d => d === current
-    ? `<span class="s here">${mark(d, 9)}${d}</span>`
+    ? (back ? `<a class="s here" href="${back}">${mark(d, 9)}${d}</a>` : `<span class="s here">${mark(d, 9)}${d}</span>`)
     : `<a class="s" href="#/${d}">${d}</a>`).join('');
   return `<nav class="top"><a class="s name" href="#/">${esc(P.name)}</a>${current === undefined ? `<span class="s">${esc(P.tagline)}</span>` : links}</nav>`;
 }
@@ -168,7 +168,9 @@ function project(id) {
   const city = CITIES[c.city] || content.cities[c.city] || {};
   const place = [c.group || (c.venues || []).map(v => v.name).join(', '), city.name].filter(Boolean).filter((v, k, a) => a.indexOf(v) === k).join(', ');
   const has = c.photos.length > 0;
-  app.innerHTML = `<div class="page proj view${has ? '' : ' nophoto'}">${top(c.direction)}
+  const back = c.education ? '#/about' : `#/${c.direction}?at=${c.id}`;
+  app.innerHTML = `<div class="page proj view${has ? '' : ' nophoto'}">${top(c.direction, back)}
+    <a class="s backbar" href="${back}">← ${c.education ? 'about' : 'back to the reel'}</a>
     <main class="main">${has ? `<div class="hero" id="hero">${media(c.photos[0], c.title)}</div>
       <div class="thumbs">${c.photos.length > 1 ? c.photos.map((p, k) => `<img class="th${k ? '' : ' on'}" src="${esc(thumb(p.src))}" data-k="${k}" alt="" loading="lazy" decoding="async">`).join('') : ''}</div>` : ''}</main>
     <section class="info">
