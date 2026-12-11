@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page. skills: hard (software by area) and soft, shown on About.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page. skills: hard (software by area) and soft, shown on About. graphic: posters, logos and websites on the graphic design page; src image, title, kind, optional project id or url.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "cultural producer  designer  researcher",
@@ -1558,5 +1558,33 @@
       "Schedules, deadlines, live show pressure",
       "Clear communication across cultures, in English, Russian, Italian"
     ]
-  }
+  },
+  "graphic": [
+    {
+      "src": "photos/graphic/01.jpg",
+      "title": "Untamed Beauty",
+      "kind": "Lecture poster"
+    },
+    {
+      "src": "photos/graphic/02.jpg",
+      "title": "How to Enrol in a European University",
+      "kind": "Lecture poster"
+    },
+    {
+      "src": "photos/graphic/03.jpg",
+      "title": "Print Shop",
+      "kind": "Opening poster"
+    },
+    {
+      "src": "photos/graphic/04.jpg",
+      "title": "T.D.F.N.T.N.",
+      "kind": "Exhibition poster",
+      "project": "tdfntn"
+    },
+    {
+      "src": "photos/graphic/05.jpg",
+      "title": "Ca' Nottieri",
+      "kind": "Logo"
+    }
+  ]
 }

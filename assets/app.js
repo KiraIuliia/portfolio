@@ -87,7 +87,7 @@ function top(current, back) {
   return `<nav class="top"><a class="s name" href="#/">${esc(P.name)}</a>${current === undefined ? `<span class="s">${esc(P.tagline)}</span>` : links}</nav>`;
 }
 const email = (P.contacts || []).find(c => c.label === 'EMAIL');
-const footer = () => `<footer class="bottom"><a class="s" href="#/about">about</a><a class="s" href="#/about">education</a>${email ? `<a class="s" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}</footer>`;
+const footer = () => `<footer class="bottom"><a class="s" href="#/about">about</a><a class="s" href="#/about">education</a>${(content.graphic || []).length ? '<a class="s" href="#/graphic">graphic design</a>' : ''}${email ? `<a class="s" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}</footer>`;
 
 /* ---------- views ---------- */
 const YEARS = new Date().getFullYear() - 2017;
@@ -208,6 +208,23 @@ function about() {
   drawMap(document.getElementById('map'), {...mapSize(true), labels: true});
 }
 
+// posters, logos and websites; a tile opens the work large, a click anywhere closes it
+function graphic() {
+  const G = content.graphic || [];
+  app.innerHTML = `<div class="page view">${top(null)}
+    <main class="main gd">
+      <span class="s">graphic design</span>
+      <div class="gdgrid">${G.map((g, i) => `<figure data-i="${i}"><img src="${esc(thumb(g.src))}" alt="${esc(g.title)}" loading="lazy" decoding="async">
+        <figcaption class="s"><span class="v">${esc(g.title)}</span><span>${esc(g.kind)}</span>${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">visit site</a>` : ''}${g.project ? `<a href="#/p/${esc(g.project)}">project</a>` : ''}</figcaption></figure>`).join('')}</div>
+    </main>${footer()}</div>`;
+  app.querySelectorAll('.gdgrid img').forEach(im => im.onclick = () => {
+    const g = G[im.parentNode.dataset.i];
+    const lb = document.createElement('div'); lb.className = 'lb view';
+    lb.innerHTML = `<img src="${esc(g.src)}" alt="${esc(g.title)}"><span class="s">${esc(g.title)}</span>`;
+    lb.onclick = () => lb.remove(); document.body.appendChild(lb);
+  });
+}
+
 /* ---------- router ---------- */
 // setting location.hash fires hashchange, which renders; rendering here too drew every page twice (a visible blink)
 function go(h, replace) {
@@ -222,6 +239,7 @@ function route() {
   if (DIRS.includes(parts[0])) reelView(parts[0], qs.get('role') || 'all', qs.get('at'));
   else if (parts[0] === 'p' && parts[1]) project(parts[1]);
   else if (parts[0] === 'about') about();
+  else if (parts[0] === 'graphic') graphic();
   else home();
   if (parts[0] !== DIRS.find(d => d === parts[0])) scrollTo(0, 0);
 }
@@ -242,7 +260,7 @@ addEventListener('wheel', e => {
   acc = 0; lock = now + 650;
 }, {passive: false});
 addEventListener('keydown', e => {
-  if (e.key === 'Escape') go('#/');
+  if (e.key === 'Escape') { const lb = document.querySelector('.lb'); if (lb) { lb.remove(); return; } go('#/'); }
   if (!reel) return;
   if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); reel.step(1); }
   if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); reel.step(-1); }
