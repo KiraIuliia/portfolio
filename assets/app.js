@@ -216,6 +216,8 @@ function graphic() {
       <span class="s">graphic design</span>
       <div class="gdgrid">${G.map((g, i) => `<figure data-i="${i}"><img src="${esc(thumb(g.src))}" alt="${esc(g.title)}" loading="lazy" decoding="async">
         <figcaption class="s"><span class="v">${esc(g.title)}</span><span>${esc(g.kind)}</span>${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">visit site</a>` : ''}${g.project ? `<a href="#/p/${esc(g.project)}">project</a>` : ''}</figcaption></figure>`).join('')}</div>
+      ${(content.sites || []).length ? `<span class="s">websites</span>
+      <div class="sites">${content.sites.map(w => `<div class="site s"><a class="v" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title)} ↗</a><span>${esc(w.kind)}</span>${w.project ? `<a href="#/p/${esc(w.project)}">project</a>` : ''}</div>`).join('')}</div>` : ''}
     </main>${footer()}</div>`;
   app.querySelectorAll('.gdgrid img').forEach(im => im.onclick = () => {
     const g = G[im.parentNode.dataset.i];
