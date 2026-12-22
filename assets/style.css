@@ -6,7 +6,7 @@
    .n     name     things with a name: projects, schools, tools, posters, sites
    p      text     reading text
    .s     caption  navigation and facts, small caps, grey; .v = black when it is a value
-   Case: never mixed. Manrope is all lowercase, .w and .s are all capitals; content.json keeps normal spelling
+   Case: never mixed. Manrope is all lowercase; .w, .s and her name on the home page are all capitals; content.json keeps normal spelling
    Spacing: --s1 inside a pair, --s2 between items, --s3 heading to content, --s4 between blocks, --s5 between sections */
 :root{
   --role:#00a651; /* Bottega Veneta green, used only for roles */
@@ -59,6 +59,7 @@ svg.map circle.pt{cursor:pointer;transition:opacity .3s}
 /* home */
 .home .main{gap:var(--s5);padding:32px 0 var(--s5)}
 .intro{display:flex;flex-direction:column;align-items:center;text-align:center}
+.intro h1{text-transform:uppercase;letter-spacing:.05em;margin-right:-.05em}
 .intro .tag{margin-top:14px}.intro p{max-width:520px;margin-top:var(--s3)}.intro .yrs{margin-top:var(--s2)}
 .dirs{display:flex;flex-direction:column;align-items:center;gap:var(--s4)}
 .dir{display:flex;flex-direction:column;align-items:center;text-align:center;transition:opacity .3s}
