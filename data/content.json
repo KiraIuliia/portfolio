@@ -1,5 +1,5 @@
 {
-  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page. skills: hard (software by area) and soft, shown on About. graphic: posters, logos and websites on the graphic design page; src image, title, kind, optional project id or url. sites: websites listed on the graphic design page, each with its live url.",
+  "_readme": "All texts of the white site. direction: culture, design or crossover. tags: roles shown on the reel and used by its filter (art direction, production, management). from and to are years; to null means since. education true puts the chapter in About instead of the reels. photos: list of {src, caption}; add video with an mp4 path to play a clip, src is then its poster frame. Never use slashes, middle dots or ampersands in texts, except the brand Dolce & Gabbana. highlights: key projects named under each direction on the home page. trusted: brands and museums named on the home page, each opens its project. education degree: shown on the home page. skills: hard (software by area) and soft, shown on About. graphic: posters, logos and websites on the graphic design page; src image, title, kind, optional project id or url. sites: websites listed on the graphic design page, each with its live url. frame: usual width to height ratio of a project's photos, the shape of its photo frame; 1.5 when missing.",
   "person": {
     "name": "Kira Iuliia Tselishcheva",
     "tagline": "cultural producer  designer  researcher",
@@ -195,7 +195,8 @@
       ],
       "tags": [
         "production"
-      ]
+      ],
+      "frame": 1.6
     },
     {
       "id": "puzzle",
@@ -269,7 +270,8 @@
       "tags": [
         "management",
         "production"
-      ]
+      ],
+      "frame": 1
     },
     {
       "id": "graduation",
@@ -316,7 +318,8 @@
       ],
       "tags": [
         "production"
-      ]
+      ],
+      "frame": 1.25
     },
     {
       "id": "letniy",
@@ -346,7 +349,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "zavtra",
@@ -416,7 +420,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.5
     },
     {
       "id": "bar",
@@ -462,7 +467,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "sonata",
@@ -524,7 +530,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.44
     },
     {
       "id": "mutabor",
@@ -590,7 +597,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.5
     },
     {
       "id": "dlt",
@@ -631,7 +639,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "lastflower",
@@ -669,7 +678,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "sotvorenie",
@@ -729,7 +739,8 @@
       "tags": [
         "production",
         "management"
-      ]
+      ],
+      "frame": 1.51
     },
     {
       "id": "ugly",
@@ -759,7 +770,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "polimi",
@@ -844,7 +856,8 @@
       "tags": [
         "art direction",
         "production"
-      ]
+      ],
+      "frame": 1
     },
     {
       "id": "manga",
@@ -905,7 +918,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.33
     },
     {
       "id": "godofcoffee",
@@ -953,7 +967,8 @@
       "tags": [
         "art direction",
         "management"
-      ]
+      ],
+      "frame": 1.6
     },
     {
       "id": "043",
@@ -983,7 +998,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.5
     },
     {
       "id": "apophis",
@@ -1020,7 +1036,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "pit",
@@ -1056,7 +1073,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "tunnel",
@@ -1089,7 +1107,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "statale",
@@ -1180,7 +1199,8 @@
       "tags": [
         "management",
         "production"
-      ]
+      ],
+      "frame": 1.5
     },
     {
       "id": "platform",
@@ -1259,7 +1279,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1.6
     },
     {
       "id": "kant",
@@ -1321,7 +1342,8 @@
       "tags": [
         "production",
         "management"
-      ]
+      ],
+      "frame": 1.33
     },
     {
       "id": "topology",
@@ -1389,7 +1411,8 @@
       "tags": [
         "production",
         "management"
-      ]
+      ],
+      "frame": 1.5
     },
     {
       "id": "tssr",
@@ -1457,7 +1480,8 @@
           "caption": ""
         }
       ],
-      "tags": []
+      "tags": [],
+      "frame": 1
     },
     {
       "id": "sparkg",

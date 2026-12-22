@@ -39,7 +39,7 @@ const thumb = src => src.replace(/\/([^/]+)$/, '/t/$1'); // small copies for pre
 
 /* ---------- map ---------- */
 const land = topojson.feature(BORDERS, BORDERS.objects[Object.keys(BORDERS.objects)[0]]);
-const SIDE = {spb: 'r', msk: 'r', kgd: 'l', mil: 'l', esp: 'l', rom: 'l', nap: 'b', mne: 'r', mes: 'l', tbs: 'r', tlv: 'r'};
+const SIDE = {spb: 'r', msk: 'r', kgd: 'l', mil: 'l', esp: 'l', rom: 'l', nap: 'b', mne: 'r', mes: 't', tbs: 'r', tlv: 'r'};
 const landCache = {};
 function drawMap(el, {w = 300, h = 400, only = null, active = null, labels = false} = {}) {
   if (!el) return;
@@ -72,11 +72,12 @@ function drawMap(el, {w = 300, h = 400, only = null, active = null, labels = fal
       const t = g.append('text').attr('class', 'maplabel').text(c.name);
       if (sd === 'l') t.attr('text-anchor', 'end').attr('x', x - o).attr('y', y + 3);
       else if (sd === 'b') t.attr('text-anchor', 'middle').attr('x', x).attr('y', y + o + 8);
+      else if (sd === 't') t.attr('text-anchor', 'middle').attr('x', x).attr('y', y - o - 2);
       else t.attr('x', x + o).attr('y', y + 3);
     }
   });
 }
-const mobile = () => matchMedia('(max-width:1000px)').matches;
+const mobile = () => matchMedia('(max-width:1200px)').matches;
 const mapSize = big => mobile() ? {w: Math.min(innerWidth - 32, 360), h: 260} : big ? {w: 300, h: 400} : {w: 220, h: 200};
 
 /* ---------- shared pieces ---------- */
@@ -84,8 +85,11 @@ function top(current, back) {
   const links = DIRS.map(d => d === current
     ? (back ? `<a class="s here" href="${back}">${mark(d, 9)}${d}</a>` : `<span class="s here">${mark(d, 9)}${d}</span>`)
     : `<a class="s" href="#/${d}">${d}</a>`).join('');
-  return `<nav class="top"><a class="s name" href="#/">${esc(P.name)}</a>${current === undefined ? `<span class="s">${esc(P.tagline)}</span>` : links}</nav>`;
+  return `<nav class="top"><a class="s name" href="#/">${esc(P.name)}</a>${links}</nav>`;
 }
+// groups that sit side by side, written with two spaces in content.json
+const spans = t => String(t).split(/\s{2,}/).map(x => `<span>${esc(x)}</span>`).join('');
+const DEGREES = [...content.education.filter(e => e.degree).reverse(), ...content.education.filter(e => !e.degree)]; // newest first, courses last
 const email = (P.contacts || []).find(c => c.label === 'EMAIL');
 const footer = () => `<footer class="bottom"><a class="s" href="#/about">about</a><a class="s" href="#/about">education</a>${(content.graphic || []).length ? '<a class="s" href="#/graphic">graphic design</a>' : ''}${email ? `<a class="s" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}</footer>`;
 
@@ -94,18 +98,20 @@ const YEARS = new Date().getFullYear() - 2017;
 // key projects under a direction on the home page; each opens its own page
 const key = d => {
   const cs = ((content.highlights || {})[d] || []).map(id => WORK.find(c => c.id === id)).filter(Boolean);
-  return cs.length ? `<span class="key">${cs.map(c => `<span class="s" data-go="#/p/${c.id}">${esc(c.title)}</span>`).join('')}</span>` : '';
+  return cs.length ? `<span class="key row">${cs.map(c => `<span class="n" data-go="#/p/${c.id}">${esc(c.title)}</span>`).join('')}</span>` : '';
 };
 function home() {
   const rows = DIRS.map(d => `<a class="dir" href="#/${d}">
       ${mark(d, 16)}<span class="w">${d.toUpperCase()}</span>
-      <span class="meta"><span class="s">${esc(content.directions[d])}</span><span class="s">${pad(inDir(d).length)} projects</span></span>
+      <span class="meta row s"><span>${esc(content.directions[d])}</span><span>${pad(inDir(d).length)} projects</span></span>
       ${key(d)}</a>`).join('');
   const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
-  app.innerHTML = `<div class="page view">${top()}
-    <main class="main"><div class="intro"><span class="yrs"><span class="s">${words[YEARS] || YEARS} years of practice</span><span class="s">since 2017</span></span><p>${esc(P.lead)}</p>
-      <a class="edul edu2" href="#/about"><span class="s">education</span>${(content.education || []).filter(e => e.degree).reverse().map(e => `<span class="dg"><span class="s">${esc(e.degree)}</span><span class="s">${esc(e.title)}</span></span>`).join('')}</a>
-      ${(content.trusted || []).length ? `<div class="edul"><span class="s">trusted by</span>${content.trusted.map(t => `<a class="s" href="#/p/${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>` : ''}</div><div class="dirs">${rows}</div></main>
+  app.innerHTML = `<div class="page home long view">
+    <main class="main"><header class="intro"><h1>${esc(P.name)}</h1><div class="tag row s">${spans(P.tagline)}</div><p>${esc(P.lead)}</p>
+        <div class="yrs row s"><span class="v">${words[YEARS] || YEARS} years of practice</span><span class="v">since 2017</span></div></header>
+      <div class="dirs">${rows}</div>
+      ${(content.trusted || []).length ? `<section class="sec"><h2>Trusted by</h2><div class="row stack">${content.trusted.map(t => `<a class="n" href="#/p/${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div></section>` : ''}
+      <section class="sec"><h2>Education</h2><a class="items" href="#/about">${DEGREES.filter(e => e.degree).map(e => `<span class="pair"><span class="n">${esc(e.degree)}</span><span class="s">${esc(e.title)}</span></span>`).join('')}</a></section></main>
     <aside class="side"><div id="map"></div></aside>${footer()}</div>`;
   app.querySelectorAll('[data-go]').forEach(k => k.onclick = e => { e.preventDefault(); e.stopPropagation(); go(k.dataset.go); });
   drawMap(document.getElementById('map'), {...mapSize(true), labels: true});
@@ -117,20 +123,20 @@ function reelView(dir, role, keep) {
   const roles = ROLES.filter(r => r === 'all' || base.some(c => c.tags.includes(r)));
   if (!roles.includes(role)) role = 'all';
   const CH = base.filter(c => role === 'all' || c.tags.includes(role));
-  const STEP = 19, R = mobile() ? 330 : 420;
+  const STEP = 21, R = mobile() ? 330 : 420;
   app.innerHTML = `<div class="page view">${top(dir)}
     <main class="main">
       ${roles.length > 1 ? `<div class="filters">${roles.map(r => `<button class="s${r === role ? ' on' : ''}" data-r="${r}">${r}</button>`).join('')}</div>` : ''}
       <div class="drum" id="drum"><div class="cyl" id="cyl">${CH.map((c, i) => `
         <a class="it" href="#/p/${c.id}" data-i="${i}" style="transform:rotateX(${-i * STEP}deg) translateZ(${R}px)">
-          <span class="y s">${years(c)}</span>
+          <span class="c"><span class="y s">${years(c)}</span>
           <span class="t">${mark(c.direction, 12)}${esc(c.title)}</span>
-          <span class="r s">${esc(c.role)}</span>
-          <span class="tg s">${c.tags.map(t => `<span>${t}</span>`).join('')}</span></a>`).join('')}</div></div>
+          <span class="sub"><span class="s role">${esc(c.role)}</span>
+          <span class="tg s">${c.tags.map(t => `<span>${t}</span>`).join('')}</span></span></span></a>`).join('')}</div></div>
       <div class="peek" id="peek"></div>
     </main>
     <aside class="side"><div id="map"></div></aside>
-    <footer class="bottom"><span class="s">${pad(CH.length)} projects</span><span class="s">${mobile() ? 'swipe the reel  tap to open' : 'scroll the reel  click to open'}</span></footer></div>`;
+    <footer class="bottom"><span class="s">${pad(CH.length)} projects</span><span class="s">${mobile() ? 'swipe the reel' : 'scroll the reel'}</span><span class="s">${mobile() ? 'tap to open' : 'click to open'}</span></footer></div>`;
   app.querySelectorAll('.filters button').forEach(b => b.onclick = () => go(`#/${dir}${b.dataset.r === 'all' ? '' : '?role=' + encodeURIComponent(b.dataset.r)}`, true));
   const its = [...app.querySelectorAll('.it')];
   let cur = CH.findIndex(c => c.id === keep);
@@ -167,22 +173,21 @@ function project(id) {
   const prev = list[i - 1], next = list[i + 1];
   const city = CITIES[c.city] || content.cities[c.city] || {};
   const place = [c.group || (c.venues || []).map(v => v.name).join(', '), city.name].filter(Boolean).filter((v, k, a) => a.indexOf(v) === k).join(', ');
-  const has = c.photos.length > 0;
+  const n = c.photos.length, has = n > 0;
   const back = c.education ? '#/about' : `#/${c.direction}?at=${c.id}`;
   app.innerHTML = `<div class="page proj view${has ? '' : ' nophoto'}">${top(c.direction, back)}
     <a class="s backbar" href="${back}">← ${c.education ? 'about' : 'back to the reel'}</a>
-    <main class="main">${has ? `<div class="hero" id="hero">${media(c.photos[0], c.title)}</div>
-      <div class="thumbs">${c.photos.length > 1 ? c.photos.map((p, k) => `<img class="th${k ? '' : ' on'}" src="${esc(thumb(p.src))}" data-k="${k}" alt="" loading="lazy" decoding="async">`).join('') : ''}</div>` : ''}</main>
+    <main class="main">${has ? `<div class="hero" id="hero"${c.frame ? ` style="--f:${c.frame}"` : ''}>${media(c.photos[0], c.title)}</div>
+      <div class="thumbs" style="--c:${n > 5 ? Math.ceil(n / 2) : n}">${c.photos.length > 1 ? c.photos.map((p, k) => `<img class="th${k ? '' : ' on'}" src="${esc(thumb(p.src))}" data-k="${k}" alt="" loading="lazy" decoding="async">`).join('') : ''}</div>` : ''}</main>
     <section class="info">
-      <a class="s here" href="#/${c.direction}">${mark(c.direction, 9)}${c.direction}</a>
       <h1>${esc(c.title)}</h1>
+      <span class="s role">${esc(c.role)}</span>
+      <p>${esc(c.text)}</p>
       <div class="facts s">
         ${years(c) ? `<span>year</span><span class="v">${years(c)}</span>` : ''}
-        <span>role</span><span class="v role">${esc(c.role)}</span>
         ${c.tags.length ? `<span>work</span><span class="v">${c.tags.join(', ')}</span>` : ''}
         ${place ? `<span>place</span><span class="v">${esc(place)}</span>` : ''}
       </div>
-      <p>${esc(c.text)}</p>
       <div id="map"></div>
     </section>
     <footer class="bottom">${prev ? `<a class="s" href="#/p/${prev.id}">← ${esc(prev.title)}</a>` : ''}<a class="s" href="#/${c.direction}?at=${c.id}">back to the reel</a>${next ? `<a class="s" href="#/p/${next.id}">${esc(next.title)} →</a>` : ''}</footer></div>`;
@@ -193,16 +198,16 @@ function project(id) {
 }
 
 function about() {
-  app.innerHTML = `<div class="page view">${top(null)}
+  app.innerHTML = `<div class="page long view">${top(null)}
     <main class="main about">
-      <span class="s">about</span><p>${esc(P.about)}</p>
-      <span class="s">education</span>
-      <div class="edu s">${content.education.map(e => `<span>${esc(e.years)}</span><span class="v">${esc(e.title)}<small class="s"><span>${esc(e.detail)}</span><span>${esc(e.place)}</span></small></span>`).join('')}</div>
-      ${content.skills ? `<span class="s">hard skills</span>
-      <div class="edu s">${content.skills.hard.map(h => `<span>${esc(h.area)}</span><span class="v">${esc(h.tools)}</span>`).join('')}</div>
-      <span class="s">soft skills</span>
-      <div class="soft s">${content.skills.soft.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
-      ${email ? `<span class="s">contact</span><a class="s" style="color:var(--ink)" href="mailto:${esc(email.value)}">${esc(email.value)}</a>` : ''}
+      <section class="sec"><h1>About</h1><p>${esc(P.about)}</p></section>
+      <section class="sec"><h2>Education</h2>
+        <div class="edu">${DEGREES.map(e => `<span class="s">${esc(e.years)}</span><span class="pair"><span class="n">${esc(e.degree || e.detail)}</span><span class="s">${esc(e.title)}, ${esc(e.place)}</span></span>`).join('')}</div></section>
+      ${content.skills ? `<section class="sec"><h2>Hard skills</h2>
+        <div class="edu">${content.skills.hard.map(h => `<span class="s">${esc(h.area)}</span><span class="n">${esc(h.tools)}</span>`).join('')}</div></section>
+      <section class="sec"><h2>Soft skills</h2>
+        <div class="items">${content.skills.soft.map(t => `<span class="n">${esc(t)}</span>`).join('')}</div></section>` : ''}
+      ${email ? `<section class="sec"><h2>Contact</h2><a class="n" href="mailto:${esc(email.value)}">${esc(email.value)}</a></section>` : ''}
     </main>
     <aside class="side"><div id="map"></div></aside>${footer()}</div>`;
   drawMap(document.getElementById('map'), {...mapSize(true), labels: true});
@@ -213,11 +218,11 @@ function graphic() {
   const G = content.graphic || [];
   app.innerHTML = `<div class="page view">${top(null)}
     <main class="main gd">
-      <span class="s">graphic design</span>
+      <h1>Graphic design</h1>
       <div class="gdgrid">${G.map((g, i) => `<figure data-i="${i}"><img src="${esc(thumb(g.src))}" alt="${esc(g.title)}" loading="lazy" decoding="async">
-        <figcaption class="s"><span class="v">${esc(g.title)}</span><span>${esc(g.kind)}</span>${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">visit site</a>` : ''}${g.project ? `<a href="#/p/${esc(g.project)}">project</a>` : ''}</figcaption></figure>`).join('')}</div>
-      ${(content.sites || []).length ? `<span class="s">websites</span>
-      <div class="sites">${content.sites.map(w => `<div class="site s"><a class="v" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title)} ↗</a><span>${esc(w.kind)}</span>${w.project ? `<a href="#/p/${esc(w.project)}">project</a>` : ''}</div>`).join('')}</div>` : ''}
+        <figcaption><span class="n">${esc(g.title)}</span><span class="s">${esc(g.kind)}</span>${g.url ? `<a class="s v" href="${esc(g.url)}" target="_blank" rel="noopener">visit site</a>` : ''}${g.project ? `<a class="s v" href="#/p/${esc(g.project)}">see project</a>` : ''}</figcaption></figure>`).join('')}</div>
+      ${(content.sites || []).length ? `<section class="sec"><h2>Websites</h2>
+      <div class="items">${content.sites.map(w => `<div class="pair"><a class="n" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title)} ↗</a><span class="s">${esc(w.kind)}</span>${w.project ? `<a class="s v" href="#/p/${esc(w.project)}">see project</a>` : ''}</div>`).join('')}</div></section>` : ''}
     </main>${footer()}</div>`;
   app.querySelectorAll('.gdgrid img').forEach(im => im.onclick = () => {
     const g = G[im.parentNode.dataset.i];
